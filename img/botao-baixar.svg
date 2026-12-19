@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="88" viewBox="0 0 460 88" role="img" aria-label="Baixar instalador">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#57AD22"/><stop offset="1" stop-color="#357F10"/></linearGradient></defs>
+  <rect width="460" height="88" fill="#16330A"/>
+  <rect x="3" y="3" width="454" height="82" fill="url(#g)"/>
+  <path d="M3 3h454v4H7v78H3z" fill="#A6F070" opacity=".55"/>
+  <path d="M457 85H3v-5h449V3h5z" fill="#163A06" opacity=".6"/>
+  <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff">
+    <text x="232" y="46" font-size="27" font-weight="800" letter-spacing="1.5" fill="#000" opacity=".45">BAIXAR INSTALADOR</text>
+    <text x="230" y="44" font-size="27" font-weight="800" letter-spacing="1.5">BAIXAR INSTALADOR</text>
+    <text x="230" y="67" font-size="14" font-weight="600">Sempre a última versão (.exe)</text>
+  </g>
+</svg>
