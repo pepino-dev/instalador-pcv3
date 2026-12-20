@@ -8,12 +8,15 @@
 ![Fabric](https://img.shields.io/badge/Fabric-0.20.1-DBD0B4?style=for-the-badge)
 ![Mods](https://img.shields.io/badge/Mods-44-9333EA?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge)
+![macOS](https://img.shields.io/badge/macOS-Intel%20%7C%20Apple%20Silicon-555555?style=for-the-badge&logo=apple)
 
 <br>
 
 <a href="https://github.com/pepino-dev/instalador-pcv3/releases/latest/download/Instalador-PepinoCraft-v3.exe"><img src="img/botao-baixar.svg" alt="Baixar o instalador (.exe)" height="80"></a>
 &nbsp;
 <a href="https://github.com/pepino-dev/instalador-pcv3/releases/latest/download/PepinoCraft-v3-Instalador.zip"><img src="img/botao-zip.svg" alt="Baixar o ZIP" height="80"></a>
+<br>
+<a href="https://github.com/pepino-dev/instalador-pcv3/releases/latest/download/PepinoCraft-v3-Mac.zip"><img src="img/botao-mac.svg" alt="Baixar para Mac" height="80"></a>
 
 [Todas as versões](https://github.com/pepino-dev/instalador-pcv3/releases) ·
 [Site do PepinoCraft v3](https://pepino-dev.github.io/SitePepino/pcv3.html)
@@ -49,6 +52,29 @@
 <br>
 
 Esse aviso aparece porque o instalador não tem assinatura digital, que é paga. Clique em **Mais informações** e depois em **Executar assim mesmo**.
+
+</details>
+
+<details>
+<summary><b>🍎 Tem Mac?</b></summary>
+
+<br>
+
+1. Baixe o **[instalador para Mac](https://github.com/pepino-dev/instalador-pcv3/releases/latest/download/PepinoCraft-v3-Mac.zip)** e abra o ZIP. O Mac extrai sozinho.
+2. **Feche o Minecraft Launcher.**
+3. Dê dois cliques em **Instalar PepinoCraft v3** e siga as janelas.
+
+O Mac pode dizer que a Apple não conseguiu verificar o app, porque ele não é assinado pela Apple. Nesse caso:
+1. Clique em **OK**.
+2. Abra **Ajustes do Sistema → Privacidade e Segurança**.
+3. Role até o fim e clique em **Abrir Mesmo Assim**.
+
+Se mesmo assim não abrir, use o Terminal:
+1. Abra o app **Terminal**.
+2. Digite `bash` e um espaço.
+3. Arraste o arquivo **Instalar pelo Terminal.command** pra dentro da janela e aperte Enter.
+
+No Mac, nem todo shader funciona. Se algum der problema, tente o **Complementary**.
 
 </details>
 
@@ -219,7 +245,9 @@ Os outros mods precisam delas para funcionar:
 | **O instalador travou** | Abra ele de novo e clique em **Sim** para fechar o antigo |
 | **O jogo está lento** | Desligue o shader. No notebook, reinstale com a opção da placa dedicada ligada |
 
-Ainda não foi? Cole `%TEMP%` na barra de endereço do Explorador de Arquivos, pegue o arquivo `pepinocraft-instalador.log` e mande para **@fekkho**.
+Ainda não foi? Mande o arquivo de registro do instalador para **@fekkho**:
+- **Windows:** cole `%TEMP%` na barra de endereço do Explorador de Arquivos e pegue o `pepinocraft-instalador.log`.
+- **Mac:** no Finder, use **Ir → Ir para a Pasta**, digite `~/Library/Logs` e pegue o `pepinocraft-instalador.log`.
 
 Para remover tudo, abra o instalador e clique em **Desinstalar**. Isso **apaga também os mundos** salvos no perfil PepinoCraft v3.
 

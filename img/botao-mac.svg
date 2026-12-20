@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="88" viewBox="0 0 460 88" role="img" aria-label="Baixar para Mac">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C5F66"/><stop offset="1" stop-color="#34363B"/></linearGradient></defs>
+  <rect width="460" height="88" fill="#141518"/>
+  <rect x="3" y="3" width="454" height="82" fill="url(#g)"/>
+  <path d="M3 3h454v4H7v78H3z" fill="#B9BDC6" opacity=".55"/>
+  <path d="M457 85H3v-5h449V3h5z" fill="#101114" opacity=".6"/>
+  <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff">
+    <text x="232" y="46" font-size="27" font-weight="800" letter-spacing="1.5" fill="#000" opacity=".45">BAIXAR PARA MAC</text>
+    <text x="230" y="44" font-size="27" font-weight="800" letter-spacing="1.5">BAIXAR PARA MAC</text>
+    <text x="230" y="67" font-size="14" font-weight="600">Intel e Apple Silicon (.zip)</text>
+  </g>
+</svg>
